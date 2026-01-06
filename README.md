@@ -75,7 +75,7 @@ Thay vì dùng threshold 0.5 cho tất cả nhãn, project tối ưu **threshold
 
 ## 📄 Report
 
-- **DOCX**: [Project Report]()
+- **DOCX**: [Project Report](https://github.com/trinhnguyen29/Jigsaw-Toxic-Comment-Classification/blob/main/b%C3%A1o-c%C3%A1o.docx)
 
 ---
 

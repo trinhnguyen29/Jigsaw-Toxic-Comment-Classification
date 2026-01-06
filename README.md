@@ -69,7 +69,7 @@ Thay vì dùng threshold 0.5 cho tất cả nhãn, project tối ưu **threshold
 
 ## 🎥 Video Demo
 
-- **YouTube**: [Watch Demo]()
+- **YouTube**: [Watch Demo](https://youtu.be/yHNbGH7srAE)
 
 ---
 

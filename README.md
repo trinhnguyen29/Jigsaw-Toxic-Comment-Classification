@@ -62,8 +62,8 @@ Thay vì dùng threshold 0.5 cho tất cả nhãn, project tối ưu **threshold
 
 ## 🔗 Demo
 
-- **Gradio**: [Live Demo]()
-- **FastAPI**: [API Docs / Swagger]()
+- **Gradio**: [Demo Link](https://huggingface.co/spaces/njzozo/jigsaw-toxic-comment-classification-gradio)
+- **FastAPI**: [API Link](https://huggingface.co/spaces/njzozo/jigsaw-toxic-comment-classification-fastapi)
 
 ---
 
